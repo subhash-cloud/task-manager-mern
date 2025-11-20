@@ -1,0 +1,27 @@
+###
+GET http://localhost:3000/api/tasks
+###
+POST http://localhost:3000/api/tasks
+Content-Type: application/json
+ 
+{
+    "title":"kolkata",
+    "description":"going to kolkata",
+    "status":"ongoing"
+
+}
+
+###
+
+DELETE  http://localhost:3000/api/tasks/691efbba82b23574c992bb9a
+
+####
+PATCH http://localhost:3000/api/tasks/691f26d6f69dda850890588f
+
+Content-Type: application/json
+
+{
+    "title":"card",
+    "status":"in progress"
+     
+}
